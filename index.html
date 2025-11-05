@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly">🦋</div>
+    
+    <div class="login-box">
+        <div class="avatar">🦋</div>
+        
+        <h1>Login</h1>
+        
+        <div class="input-group">
+            <label>Usuário/Email</label>
+            <input type="text" id="usuarioEmail" placeholder="Digite seu usuário">
+        </div>
+        
+        <div class="input-group">
+            <label>Senha</label>
+            <input type="password" id="senha" placeholder="Digite sua senha">
+        </div>
+        
+        <button id="btnEntrar">ENTRAR</button>
+    </div>
+
+    <script>
+        document.getElementById('btnEntrar').addEventListener('click', function() {
+            var usuarioEmail = document.getElementById('usuarioEmail').value;
+            var senha = document.getElementById('senha').value;
+
+            if((usuarioEmail === "senai" || usuarioEmail === "senai@senai.com") && senha === "Senai123") {
+                window.location.href = 'page.html';
+            } else {
+                alert("Usuário ou senha incorretos!");
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .butterfly {
+            position: fixed;
+            font-size: 50px;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .butterfly:nth-child(1) {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .butterfly:nth-child(2) {
+            top: 20%;
+            right: 15%;
+            animation-delay: 1s;
+        }
+
+        .butterfly:nth-child(3) {
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .butterfly:nth-child(4) {
+            bottom: 30%;
+            right: 10%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            25% {
+                transform: translateY(-40px) rotate(10deg);
+            }
+            50% {
+                transform: translateY(-60px) rotate(-10deg);
+            }
+            75% {
+                transform: translateY(-40px) rotate(10deg);
+            }
+        }
+
+        .welcome-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 80px 120px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 107, 157, 0.4);
+            text-align: center;
+            border: 3px solid rgba(255, 182, 193, 0.5);
+            z-index: 10;
+            position: relative;
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 52px;
+            font-weight: 700;
+            animation: pulse 2s ease-in-out infinite;
+            margin: 0;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .butterfly-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: rotate 4s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly">🦋</div>
+    
+    <div class="welcome-container">
+        <div class="butterfly-icon">🦋</div>
+        <h1>Bem-vindo</h1>
+    </div>
+
+    <script>
+        Swal.fire({
+            title: "Login feito com sucesso!",
+            text: "Parabéns! Acesso Liberado!",
+            icon: "success",
+            confirmButtonColor: "#ff6b9d"
+        });
+    </script>
+</body>
+</html>
